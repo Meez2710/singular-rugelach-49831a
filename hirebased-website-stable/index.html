@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="description" content="HireBased — workforce operations partner for construction companies across Saudi Arabia, UAE, Egypt and Libya." />
+  <title>HireBased — Workforce Operations for Construction</title>
+
+  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <meta property="og:title" content="HireBased — Construction Workforce Operations" />
+  <meta property="og:description" content="Structured hiring, onboarding and workforce operations for construction in MENA." />
+  <meta property="og:image" content="og-image.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink:#0b0b0b;
+      --surface:#13161a;
+      --sage:#90A8A8;
+      --sage-light:#B6CBCB;
+      --mist:#D8D8D8;
+      --white:#fff;
+      --line:rgba(216,216,216,.11);
+      --muted:rgba(216,216,216,.72);
+      --muted2:rgba(216,216,216,.58);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--mist);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{text-decoration:none;color:inherit}
+    img{display:block;max-width:100%}
+    .container{width:min(1120px,calc(100% - 40px));margin:auto}
+    .display{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.035em}
+
+    .construction{position:relative;overflow:hidden;background:radial-gradient(1000px 560px at 82% -10%,rgba(144,168,168,.2),transparent 62%),radial-gradient(760px 460px at 0% 100%,rgba(216,216,216,.065),transparent 64%),linear-gradient(180deg,#0b0b0b 0%,#101314 100%)}
+    .construction:before{content:"";position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(144,168,168,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(144,168,168,.075) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
+    .construction:after{content:"";position:absolute;inset:0;opacity:.15;background-image:linear-gradient(120deg,transparent 49.5%,rgba(144,168,168,.45) 49.5%,rgba(144,168,168,.45) 50.5%,transparent 50.5%),linear-gradient(60deg,transparent 49.5%,rgba(144,168,168,.36) 49.5%,rgba(144,168,168,.36) 50.5%,transparent 50.5%);background-size:220px 220px;pointer-events:none;mask-image:radial-gradient(ellipse at 83% 30%,black 0%,transparent 66%);-webkit-mask-image:radial-gradient(ellipse at 83% 30%,black 0%,transparent 66%)}
+    
+    /* Image Overlay Masks - Ensure Text Readability */
+    .hero.construction::before,#services.construction::before,#case.construction::before,#contact.construction::before{background-blend-mode:overlay;opacity:.65}
+    .construction>*{filter:drop-shadow(0 2px 8px rgba(0,0,0,.4))}
+
+    /* Construction Visual Backgrounds - Professional & Subtle */
+    .hero.construction{background-image:url('assets/construction-worker.png'),radial-gradient(1000px 560px at 82% -10%,rgba(144,168,168,.2),transparent 62%),radial-gradient(760px 460px at 0% 100%,rgba(216,216,216,.065),transparent 64%),linear-gradient(180deg,#0b0b0b 0%,#101314 100%);background-size:auto,100% 100%,100% 100%,100% 100%;background-position:right -200px bottom -120px,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,repeat;background-attachment:fixed}
+    .hero.construction:before{background-image:linear-gradient(rgba(144,168,168,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(144,168,168,.075) 1px,transparent 1px);opacity:.5}
+    .hero.construction>*{position:relative;z-index:2}
+
+    #services.construction{background-image:url('assets/building-scaffold.png'),radial-gradient(1000px 560px at 82% -10%,rgba(144,168,168,.2),transparent 62%),radial-gradient(760px 460px at 0% 100%,rgba(216,216,216,.065),transparent 64%),linear-gradient(180deg,#0b0b0b 0%,#101314 100%);background-size:auto,100% 100%,100% 100%,100% 100%;background-position:left -150px bottom -80px,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,repeat;background-attachment:fixed}
+    #services.construction:before{background-image:linear-gradient(rgba(144,168,168,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(144,168,168,.075) 1px,transparent 1px);opacity:.5}
+    #services.construction>*{position:relative;z-index:2}
+
+    #case.construction{background-image:url('assets/laying-blocks.png'),radial-gradient(1000px 560px at 82% -10%,rgba(144,168,168,.2),transparent 62%),radial-gradient(760px 460px at 0% 100%,rgba(216,216,216,.065),transparent 64%),linear-gradient(180deg,#0b0b0b 0%,#101314 100%);background-size:auto,100% 100%,100% 100%,100% 100%;background-position:right -100px bottom -140px,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,repeat;background-attachment:fixed}
+    #case.construction:before{background-image:linear-gradient(rgba(144,168,168,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(144,168,168,.075) 1px,transparent 1px);opacity:.5}
+    #case.construction>*{position:relative;z-index:2}
+
+    #contact.construction{background-image:url('assets/surveyor-crane.jpg'),radial-gradient(1000px 560px at 82% -10%,rgba(144,168,168,.2),transparent 62%),radial-gradient(760px 460px at 0% 100%,rgba(216,216,216,.065),transparent 64%),linear-gradient(180deg,#0b0b0b 0%,#101314 100%);background-size:auto,100% 100%,100% 100%,100% 100%;background-position:left -180px bottom -100px,0 0,0 0,0 0;background-repeat:no-repeat,repeat,repeat,repeat;background-attachment:fixed}
+    #contact.construction:before{background-image:linear-gradient(rgba(144,168,168,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(144,168,168,.075) 1px,transparent 1px);opacity:.5}
+    #contact.construction>*{position:relative;z-index:2}
+
+    .nav{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid var(--line);background:rgba(11,11,11,.86);backdrop-filter:blur(18px)}
+    .nav-inner{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:38px;height:38px;object-fit:contain}
+    .brand span{font-family:"Space Grotesk",Inter,sans-serif;font-weight:800;color:var(--white);font-size:19px}
+    .links{display:flex;align-items:center;gap:28px;color:rgba(216,216,216,.76);font-size:14px}
+    .links a:hover{color:var(--white)}
+    .mobile-note{display:none;color:var(--muted2);font-size:13px}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 20px;border-radius:9px;font-weight:800;font-size:14px;transition:.2s ease}
+    .btn-primary{background:var(--sage);color:#071010;border:1px solid var(--sage)}
+    .btn-primary:hover{background:var(--sage-light);transform:translateY(-1px)}
+    .btn-secondary{border:1px solid var(--line);color:var(--white);background:rgba(255,255,255,.02)}
+    .btn-secondary:hover{border-color:rgba(144,168,168,.65);background:rgba(144,168,168,.08);transform:translateY(-1px)}
+
+    .hero{padding:152px 0 112px}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--sage);text-transform:uppercase;letter-spacing:.22em;font-size:12px;font-weight:900;margin-bottom:28px}
+    .line{width:48px;height:3px;border-radius:99px;background:var(--sage);display:inline-block}
+    h1{margin:0;color:var(--white);font-size:clamp(46px,7vw,78px);line-height:1.02;font-weight:800;max-width:860px}
+    .hero p{margin:28px 0 0;max-width:720px;color:var(--muted);font-size:20px;line-height:1.65}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:38px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:760px;margin-top:56px}
+    .stat{border-left:1px solid rgba(144,168,168,.55);padding-left:16px;color:rgba(216,216,216,.66);font-size:14px;line-height:1.5}
+    .stat strong{display:block;color:var(--white);font-size:16px;margin-bottom:3px}
+
+    section{padding:96px 0;border-top:1px solid var(--line)}
+    .head{max-width:720px;margin-bottom:48px}
+    h2{margin:0;color:var(--white);font-size:clamp(34px,5vw,52px);line-height:1.08;font-weight:800}
+    .head p{color:var(--muted);font-size:18px;line-height:1.65;margin:20px 0 0}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 18px 60px rgba(0,0,0,.22)}
+    .card.featured{border-color:rgba(144,168,168,.7);box-shadow:0 28px 80px rgba(144,168,168,.14)}
+    .card h3{margin:0 0 10px;color:var(--white);font-size:22px;letter-spacing:-.02em}
+    .card p{margin:0;color:var(--muted2);line-height:1.65;font-size:15px}
+    .tag{color:var(--sage);font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+    .icon{width:46px;height:46px;display:grid;place-items:center;border-radius:12px;background:rgba(144,168,168,.13);color:var(--sage);margin-bottom:18px;font-weight:900}
+    ul{padding:0;margin:24px 0 0;list-style:none;display:grid;gap:12px}
+    li{display:flex;gap:10px;color:rgba(216,216,216,.82);font-size:14px;line-height:1.45}
+    li:before{content:"✓";color:var(--sage);font-weight:900;flex:0 0 auto}
+    .case{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .table{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px}
+    .row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px dashed var(--line)}
+    .row:last-child{border-bottom:0}.row span:first-child{color:var(--muted2)}.row span:last-child{color:var(--sage);font-weight:800}
+    .cta{text-align:center}.cta .head{margin-left:auto;margin-right:auto}.cta .eyebrow{justify-content:center}
+    footer{padding:36px 0;border-top:1px solid var(--line);background:var(--ink);color:var(--muted2)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    @media(max-width:880px){.links{display:none}.mobile-note{display:block}.hero{padding-top:128px}.stats,.grid3,.grid4,.case{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}h1{font-size:46px}.eyebrow{font-size:10px;letter-spacing:.16em}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><img src="assets/logo-mark.png" alt="HireBased logo"><span>HireBased</span></a>
+      <nav class="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#case">Case</a><a class="btn btn-primary" href="#contact">Book a call</a></nav>
+      <div class="mobile-note">Scroll below</div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero construction">
+      <div class="container">
+        <div class="eyebrow"><span class="line"></span> Workforce operations · Construction · MENA</div>
+        <h1 class="display">Structure the human side of your construction projects.</h1>
+        <p>HireBased helps contractors, developers and engineering consultancies across Saudi Arabia, the UAE, Egypt and Libya hire, onboard and operate site-critical teams with structure, speed and accountability.</p>
+        <div class="actions"><a class="btn btn-primary" href="#contact">Book a discovery call →</a><a class="btn btn-secondary" href="#services">See services</a></div>
+        <div class="stats"><div class="stat"><strong>7-day shortlist</strong>For urgent senior and technical roles</div><div class="stat"><strong>90-day guarantee</strong>Replacement support on every hire</div><div class="stat"><strong>MENA focus</strong>Saudi · UAE · Egypt · Libya</div></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="head"><div class="eyebrow"><span class="line"></span> The problem</div><h2 class="display">Construction projects do not fail on drawings. They fail on people.</h2><p>Delays, rework and cost overruns often come from wrong hires, weak onboarding and unclear workforce ownership.</p></div>
+        <div class="grid3"><article class="card"><div class="icon">01</div><h3>Wrong hires</h3><p>Senior roles filled in a rush create expensive execution problems later.</p></article><article class="card"><div class="icon">02</div><h3>Weak onboarding</h3><p>New hires enter projects without clear context, standards or first-week structure.</p></article><article class="card"><div class="icon">03</div><h3>No operating system</h3><p>Hiring, onboarding and workforce reporting run through scattered messages and spreadsheets.</p></article></div>
+      </div>
+    </section>
+
+    <section id="services" class="construction">
+      <div class="container">
+        <div class="head"><div class="eyebrow"><span class="line"></span> Services</div><h2 class="display">Three ways to work with HireBased.</h2><p>Start where the operational pain is sharpest, then expand when the system proves value.</p></div>
+        <div class="grid3">
+          <article class="card"><div class="tag">Tier 1</div><h3>Hiring Support</h3><p>Find, evaluate and hire the right construction professionals for site-critical roles.</p><ul><li>Strategic sourcing for senior and technical roles</li><li>Structured candidate evaluation</li><li>Interview coordination and shortlisting</li><li>90-day replacement guarantee</li></ul></article>
+          <article class="card featured"><div class="tag">Tier 2 · Most popular</div><h3>Onboarding System</h3><p>Turn new hires into productive team members with a structured onboarding system.</p><ul><li>Digital onboarding portal and first-week journey</li><li>Role-specific 30 / 60 / 90 day plans</li><li>SOPs, checklists and handover templates</li><li>Includes hiring coordination</li></ul></article>
+          <article class="card"><div class="tag">Tier 3</div><h3>Full Workforce Operations</h3><p>Run hiring, onboarding and workforce performance as one connected operating system.</p><ul><li>Hiring and onboarding fully integrated</li><li>Workforce intelligence and reporting</li><li>Ongoing operations advisory</li><li>Dedicated partner support</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process"><div class="container"><div class="head"><div class="eyebrow"><span class="line"></span> Process</div><h2 class="display">A clear execution path from first call to workforce impact.</h2></div><div class="grid4"><article class="card"><div class="tag">Step 01</div><h3>Discovery call</h3><p>We understand your project, urgent roles, operating model and workforce bottlenecks.</p></article><article class="card"><div class="tag">Step 02</div><h3>Scope and plan</h3><p>You receive a focused engagement plan with milestones, roles, deliverables and success criteria.</p></article><article class="card"><div class="tag">Step 03</div><h3>Execution</h3><p>We run the hiring, onboarding or workforce operations process with structured reporting.</p></article><article class="card"><div class="tag">Step 04</div><h3>Improve</h3><p>We measure the outcome, close gaps and expand only where it creates operational value.</p></article></div></div></section>
+
+    <section id="case" class="construction"><div class="container case"><div><div class="eyebrow"><span class="line"></span> Engagement snapshot</div><h2 class="display">Senior site team for a Saudi contractor — staffed in 19 days.</h2><p style="color:var(--muted);font-size:18px;line-height:1.7;margin-top:22px">A contractor was close to mobilization with critical senior roles still open. HireBased ran a focused sourcing and evaluation sprint, delivered shortlists in 7 days and supported onboarding from day one.</p></div><div class="table"><div class="row"><span>Region</span><span>Saudi Arabia</span></div><div class="row"><span>Project type</span><span>Infrastructure</span></div><div class="row"><span>Roles delivered</span><span>3 senior</span></div><div class="row"><span>Shortlist time</span><span>7 days</span></div><div class="row"><span>Time to staffed</span><span>19 days</span></div><div class="row"><span>Guarantee</span><span>90 days</span></div></div></div></section>
+
+    <section><div class="container"><div class="head"><div class="eyebrow"><span class="line"></span> Why HireBased</div><h2 class="display">Not a recruitment agency. A workforce operations partner.</h2></div><div class="grid4"><article class="card"><h3>Construction-first</h3><p>Built for contractors, developers, MEP companies and engineering consultancies.</p></article><article class="card"><h3>MENA-ready</h3><p>Focused on Saudi Arabia, UAE, Egypt and Libya with regional market understanding.</p></article><article class="card"><h3>Systematic</h3><p>Scorecards, SOPs and structured onboarding replace informal hiring chaos.</p></article><article class="card"><h3>Outcome-led</h3><p>The goal is not more CVs. The goal is faster, safer and more reliable workforce execution.</p></article></div></div></section>
+
+    <section id="contact" class="construction cta"><div class="container"><div class="head"><div class="eyebrow"><span class="line"></span> Contact <span class="line"></span></div><h2 class="display">Tell us about your project. We will show you the clearest workforce path.</h2><p>A 30-minute discovery call to map your hiring, onboarding and workforce operations gaps.</p></div><a class="btn btn-primary" href="mailto:hello@hirebased.com?subject=Discovery%20Call%20Request">Start your discovery call</a></div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#top"><img src="assets/logo-mark.png" alt="HireBased"><span>HireBased</span></a><div>© 2026 HireBased. All rights reserved.</div></div></footer>
+</body>
+</html>
